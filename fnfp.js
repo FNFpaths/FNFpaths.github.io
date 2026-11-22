@@ -20908,6 +20908,35 @@ const songs = [
             mscore : "97433",
             } 
         },
+{ value : "Wellerman by Sea Shanty", 
+            data : {
+            shortname : "wellerman",
+
+            dpath : "2/4th RY, 1/6th G, 1/1st RY, 1(+1)/17th RY, 1/13th R",
+            d_image : "'wellerman_drums.png'",
+            dscore : "104400",
+
+            vpath : "1/10th G, 1/1st R, 1/NN, 1/3rd G, 1/1st R, 1/NN",
+            v_image : "'wellerman_vocals.png'",
+            vscore : "111267",
+
+            gpath : "1/2nd RY, 1/12th Y, 1/2nd Y, 1/1st O, 1/7th Y, 1/4th Y",
+            g_image : "'wellerman_guitar.png'",
+            gscore : "84093",
+
+            bpath : "2/4th G, 1/1st Y, 1/1st Y, 1/3rd Y, 1/NN",
+            b_image : "'wellerman_bass.png'",
+            bscore : "58980",
+
+            lpath : "1/2nd GB, 1/14th R, 1/2nd R, 1/1st O, 1/8th R, 1/5th R",
+            l_image : "'wellerman_lead.png'",
+            lscore : "84069",
+
+            mpath : "2(+1)/5th B, 1/1st Y, 1/3rd Y, 1/NN",
+            m_image : "'wellerman_mbass.png'",
+            mscore : "57447",
+            } 
+        },
 { value : "Well, Whatever It Was by Joyce Manor", 
             data : {
             shortname : "wellwhateveritwas",
