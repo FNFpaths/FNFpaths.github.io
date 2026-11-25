@@ -2319,6 +2319,35 @@ const songs = [
             mscore : "158331",
             } 
         },
+{ value : "Black Sheep by Metric", 
+            data : {
+            shortname : "blacksheep",
+
+            dpath : "3/6th Y, 1/NN, 1/1st RB, 1/NN, 2/1st RB, 1/4th RB, 1/NN, 2/1st GO, 1/4th RB, 1/NN",
+            d_image : "'blacksheep_drums.png'",
+            dscore : "309168",
+
+            vpath : "1/7th B, 1/NN, 1/3rd B, 1/6th B, 1/7th B, 1/2nd Y, 1/NN, 1/NN, 1/1st O",
+            v_image : "'blacksheep_vocals.png'",
+            vscore : "73473",
+
+            gpath : "1/NN, 1/2nd Y, 1/3rd Y, 1/20th Y, 1(+1)/1st YB, 1/2nd Y, 1/3rd Y, 1/20th Y, 1/20th Y, 1/NN, 1/7th Y, 1/3rd Y, 1/5th Y",
+            g_image : "'blacksheep_guitar.png'",
+            gscore : "155562",
+
+            bpath : "3(+1)/1st B, 1/6th O, 1/NN, 4(+1)/4th O, 1/NN, 1/1st O, 1/1st O",
+            b_image : "'blacksheep_bass.png'",
+            bscore : "205650",
+
+            lpath : "1/NN, 1/2nd Y, 1/4th Y, 1/20th Y, 1(+1)/1st RB, 1/2nd Y, 1/6th R, 1/20th Y, 1/20th Y, 1/NN, 1/NN, 1/3rd Y, 1/5th Y",
+            l_image : "'blacksheep_lead.png'",
+            lscore : "153399",
+
+            mpath : "3(+1)/1st B, 1/6th O, 1/NN, 2/1st B, 1/1st Y, 1/1st Y, 1/NN, 1/NN, 1/NN, 1/NN",
+            m_image : "'blacksheep_mbass.png'",
+            mscore : "201708",
+            } 
+        },
 { value : "Blame Brett by The Beaches", 
             data : {
             shortname : "blamebrett",
