@@ -9221,6 +9221,35 @@ const songs = [
             mscore : "79650",
             } 
         },
+{ value : "I Follow Rivers (The Magician Remix) by Lykke Li, The Magician", 
+            data : {
+            shortname : "ifollowrivers",
+
+            dpath : "1/NN, 1/6th RY, 1/4th RY, 1/NN, 1/NN, 1/NN, 1/2nd RO, 1/NN, 1/1st GO, 1/NN, 1/NN, 1/NN",
+            d_image : "'ifollowrivers_drums.png'",
+            dscore : "240192",
+
+            vpath : "3(+1)/3rd R, 1/2nd R, 1/2nd O, 1(+1)/2nd O, 1/3rd B, 1/NN, 1/NN",
+            v_image : "'ifollowrivers_vocals.png'",
+            vscore : "96423",
+
+            gpath : "2(+1)/13th RB, 1/NN, 1/NN, 1/1st GB, 1/2nd RB, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/1st YO, 1/NN",
+            g_image : "'ifollowrivers_guitar.png'",
+            gscore : "190104",
+
+            bpath : "1/18th Y, 1/9th Y, 1/NN, 1/NN, 1/5th Y, 1(+1)/2nd Y, 1/NN, 1/NN, 1/NN, 1/NN",
+            b_image : "'ifollowrivers_bass.png'",
+            bscore : "113886",
+
+            lpath : "2(+1)/13th RY, 1/NN, 1/NN, 1/1st GB, 1/1st RY, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/1st GB, 1/NN",
+            l_image : "'ifollowrivers_lead.png'",
+            lscore : "190104",
+
+            mpath : "1/18th Y, 1/9th Y, 1/NN, 1/NN, 1/5th Y, 1(+1)/1st Y, 1/NN, 1/NN, 1/NN, 1/NN",
+            m_image : "'ifollowrivers_mbass.png'",
+            mscore : "113094",
+            } 
+        },
 { value : "if u think i'm pretty by Artemas", 
             data : {
             shortname : "ifuthinkimpretty",
