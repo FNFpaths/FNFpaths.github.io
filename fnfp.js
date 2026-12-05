@@ -4726,6 +4726,35 @@ const songs = [
             mscore : "193374",
             } 
         },
+{ value : "Dance of the Sugarplum Fairy by Altitude Music", 
+            data : {
+            shortname : "danceofthesugarplum",
+
+            dpath : "1/10th GY, 1/5th RY, 1/NN, 1/NN, 1/2nd GY, 2/1st GO",
+            d_image : "'danceofthesugarplum_drums.png'",
+            dscore : "120000",
+
+            vpath : "2/13th Y, 1/3rd B, 1/2nd GO, 1/6th R, 1/5th B",
+            v_image : "'danceofthesugarplum_vocals.png'",
+            vscore : "87714",
+
+            gpath : "1/7th B, 1/1st GB, 1/1st YO, 2/2nd G, 1/NN, 1/5th Y",
+            g_image : "'danceofthesugarplum_guitar.png'",
+            gscore : "69840",
+
+            bpath : "1/17th G, 1/4th G, 1/NN, 1/6th G, 1/2nd G, 1(+1)/1st G",
+            b_image : "'danceofthesugarplum_bass.png'",
+            bscore : "44346",
+
+            lpath : "1/7th B, 1/1st GY, 1/1st RO, 2/2nd G, 1/NN, 1/5th Y",
+            l_image : "'danceofthesugarplum_lead.png'",
+            lscore : "69840",
+
+            mpath : "1/17th G, 1/4th G, 1/NN, 1/6th G, 1/2nd G, 1(+1)/1st G",
+            m_image : "'danceofthesugarplum_mbass.png'",
+            mscore : "44346",
+            } 
+        },
 { value : "Dance Therapy by Epic Games", 
             data : {
             shortname : "dancetherapy",
@@ -5623,6 +5652,35 @@ const songs = [
             mpath : "1/NN, 1/NN, 1/3.5 beats after 1st G, 1/NN, 1/27th Y, 1/NN, 1/NN, 1/2.5 beats after 1st G, 1/NN, 1/3.5 beats after 1st G",
             m_image : "'dropitlikeitshot_mbass.png'",
             mscore : "109482",
+            } 
+        },
+{ value : "Whisper My Name by Drake", 
+            data : {
+            shortname : "duskymole",
+
+            dpath : "1/14th GY, 1/1st GY, 1/NN, 1/NN, 1/2nd GY, 1/5th GY, 1/2nd RY, 1/1st GY, 1/NN, 1/3rd RY, 1/28th GY",
+            d_image : "'duskymole_drums.png'",
+            dscore : "228384",
+
+            vpath : "1(+1)/13th Y, 1/7th B, 1/7th O, 1/1st B, 4(+1)/1st B, 1/2nd O",
+            v_image : "'duskymole_vocals.png'",
+            vscore : "198870",
+
+            gpath : "1/1st G, 1/2nd Y, 1/2nd GB, 1/3rd G, 1/3rd G, 1/1st RY, 1/NN, 2/NN, 1/6th R",
+            g_image : "'duskymole_guitar.png'",
+            gscore : "83696",
+
+            bpath : "1(+1)/5th Y, 1/NN, 1/1st B, 1/NN, 1/NN, 1/1st B, 1/1st B, 1/3rd Y, 1/3rd Y",
+            b_image : "'duskymole_bass.png'",
+            bscore : "104685",
+
+            lpath : "1/1st R, 1/2nd Y, 1/2nd GB, 1/1st G, 1/2nd R, 1/1st RY, 1/NN, 2/NN, 1/6th R",
+            l_image : "'duskymole_lead.png'",
+            lscore : "79140",
+
+            mpath : "1(+1)/5th Y, 1/NN, 1/1st B, 1/NN, 1/NN, 1/1st B, 1/1st B, 1/3rd Y, 1/3rd Y",
+            m_image : "'duskymole_mbass.png'",
+            mscore : "104685",
             } 
         },
 { value : "Dynamite by BTS", 
@@ -13223,6 +13281,35 @@ const songs = [
             mscore : "178566",
             } 
         },
+{ value : "NOKIA by Drake", 
+            data : {
+            shortname : "mutebison",
+
+            dpath : "1/1st RY, 4(+2)/1st GY, 1/17th GY, 1/1st RY, 1/1st GY, 1/NN",
+            d_image : "'mutebison_drums.png'",
+            dscore : "280944",
+
+            vpath : "1/3rd Y, 1/9th B, 1/7th Y, 1/NN, 2/2nd R, 1/4th G, 1/11th B, 1(+1)/15th B, 1/2nd G",
+            v_image : "'mutebison_vocals.png'",
+            vscore : "220086",
+
+            gpath : "2/6th Y, 1/2nd O, 3/1st GRY, 1/NN, 1/3rd GRY, 1/NN, 1/2nd GRY, 1/NN, 1/1st GRY",
+            g_image : "'mutebison_guitar.png'",
+            gscore : "150648",
+
+            bpath : "4(+2)/2nd G, 2/2nd R, 1/NN, 1/NN",
+            b_image : "'mutebison_bass.png'",
+            bscore : "85146",
+
+            lpath : "2/6th Y, 1/4th G, 3(+1)/4th RY, 1/3rd RY, 2/5th R, 1/NN, 1/1st RY",
+            l_image : "'mutebison_lead.png'",
+            lscore : "127608",
+
+            mpath : "4(+2)/2nd G, 2/2nd R, 1/NN, 1/NN",
+            m_image : "'mutebison_mbass.png'",
+            mscore : "85146",
+            } 
+        },
 { value : "my ex's best friend by mgk & blackbear", 
             data : {
             shortname : "myexesbestfriend",
@@ -15485,6 +15572,35 @@ const songs = [
             mscore : "28887",
             } 
         },
+{ value : "Princess by Drake", 
+            data : {
+            shortname : "rapidyak",
+
+            dpath : "1/4th RB, 1/2nd RB, 1/1st RB",
+            d_image : "'rapidyak_drums.png'",
+            dscore : "24624",
+
+            vpath : "2(+1)/1st B, 1/6th B, 3/3rd R, 1/NN, 1/NN, 1/2nd R",
+            v_image : "'rapidyak_vocals.png'",
+            vscore : "104838",
+
+            gpath : "1/4th Y, 1/2nd B, 1/NN, 1/NN, 1/NN, 1/6th R, 1/2nd R, 1/NN, 1/NN, 1/NN, 1/NN",
+            g_image : "'rapidyak_guitar.png'",
+            gscore : "62889",
+
+            bpath : "2/1st Y, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
+            b_image : "'rapidyak_bass.png'",
+            bscore : "62784",
+
+            lpath : "1/2nd B, 1/2nd B, 1/NN, 1/NN, 1/NN, 1/6th R, 1/2nd R, 1/NN, 1/NN, 1/NN, 1/NN",
+            l_image : "'rapidyak_lead.png'",
+            lscore : "62622",
+
+            mpath : "2/1st Y, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
+            m_image : "'rapidyak_mbass.png'",
+            mscore : "62784",
+            } 
+        },
 { value : "Ready For It by Epic Games", 
             data : {
             shortname : "readyforit",
@@ -16005,6 +16121,35 @@ const songs = [
             mpath : "2(+1)/6th G, 1/2nd G, 1/4th G",
             m_image : "'rottweiler_mbass.png'",
             mscore : "27828",
+            } 
+        },
+{ value : "Rowdy by Epic Games", 
+            data : {
+            shortname : "rowdy",
+
+            dpath : "1/2nd GY, 1/4th GY, 2/1st GO, 1/9th Y, 1/1st GY, 1/1st GO, 2/1st Y, 1/NN, 1/2nd B",
+            d_image : "'rowdy_drums.png'",
+            dscore : "184032",
+
+            vpath : "1/5th R, 1/3rd B, 1/NN, 1/1st R, 1/3rd R, 1/5th Y, 1/NN, 1/6th B, 1/9th Y, 1/2nd R, 1/1st Y",
+            v_image : "'rowdy_vocals.png'",
+            vscore : "140742",
+
+            gpath : "1(+1)/2nd RY, 1/8th B, 1/2nd B, 1/1st R, 1(+1)/6th RB, 2/10th R, 1/NN, 1/1st O",
+            g_image : "'rowdy_guitar.png'",
+            gscore : "176508",
+
+            bpath : "1/13th B, 1(+1)/10th B, 1/5th R, 1/13th R, 1/5th R, 1/NN, 1/2nd R, 2/5th G",
+            b_image : "'rowdy_bass.png'",
+            bscore : "148407",
+
+            lpath : "1(+1)/2nd GY, 1/1st R, 1/2nd B, 1/1st Y, 1(+1)/6th RY, 2/10th R, 1/NN, 1/1st O",
+            l_image : "'rowdy_lead.png'",
+            lscore : "170748",
+
+            mpath : "1/13th B, 1(+1)/10th B, 1/5th R, 1/13th R, 1/7th Y, 1/NN, 1/2nd R, 2/5th G",
+            m_image : "'rowdy_mbass.png'",
+            mscore : "146247",
             } 
         },
 { value : "Ruby Soho by Rancid", 
@@ -19777,6 +19922,35 @@ const songs = [
             mscore : "220059",
             } 
         },
+{ value : "The Wardens by Epic Games", 
+            data : {
+            shortname : "thewardens",
+
+            dpath : "1/5th GY, 1/1st GO, 1/4th GY, 1(+1)/17th Y, 1/6th GB",
+            d_image : "'thewardens_drums.png'",
+            dscore : "129024",
+
+            vpath : "1/23rd Y, 1/5th B, 1/11th R, 2/NN",
+            v_image : "'thewardens_vocals.png'",
+            vscore : "128808",
+
+            gpath : "1/8th RB, 3/2nd GB, 1/NN",
+            g_image : "'thewardens_guitar.png'",
+            gscore : "144408",
+
+            bpath : "3(+1)/18th R, 1/8th Y",
+            b_image : "'thewardens_bass.png'",
+            bscore : "75483",
+
+            lpath : "1/8th GB, 3/1st GY, 1/NN",
+            l_image : "'thewardens_lead.png'",
+            lscore : "135816",
+
+            mpath : "1/2nd Y, 1/3rd O, 1/15th R, 1/7th Y, 1/7th Y",
+            m_image : "'thewardens_mbass.png'",
+            mscore : "74187",
+            } 
+        },
 { value : "The Way Life Goes by Lil Uzi Vert ft. Oh Wonder", 
             data : {
             shortname : "thewawylifegoes",
@@ -20877,6 +21051,35 @@ const songs = [
             mpath : "1/15th G, 1/6th G, 1/10th G, 1/34th G, 1/35th G, 1/29th G, 1/31st G, 1/1 beats after 3rd B, 1/1st G, 1/5th G, 1/5th G, 1/5th G, 1/13th G, 1/9th R, 1/16th R, 1/NN, 1/5th G, 1/2nd R, 1/38th G, 1/31st G, 1/49th G, 1/NN, 1/35th G, 1/6th R",
             m_image : "'welcomehome_mbass.png'",
             mscore : "380328",
+            } 
+        },
+{ value : "Welcome to Barrier Bay by Epic Games", 
+            data : {
+            shortname : "welcometobarrierbay",
+
+            dpath : "1/NN, 4(+1)/3rd GY, 1/1st GO",
+            d_image : "'welcometobarrierbay_drums.png'",
+            dscore : "82524",
+
+            vpath : "3(+1)/1st G, 2/2nd R",
+            v_image : "'welcometobarrierbay_vocals.png'",
+            vscore : "118797",
+
+            gpath : "1/3 beats after 2nd R, 1/4th G, 1/NN, 1/4th Y, 1/1st Y, 1/1st B",
+            g_image : "'welcometobarrierbay_guitar.png'",
+            gscore : "34375",
+
+            bpath : "1/3rd G, 4(+1)/1st B, 1/NN",
+            b_image : "'welcometobarrierbay_bass.png'",
+            bscore : "38025",
+
+            lpath : "1/3 beats after 2nd R, 1/4th G, 1/NN, 1/4th Y, 1/1st Y, 1/1st B",
+            l_image : "'welcometobarrierbay_lead.png'",
+            lscore : "34375",
+
+            mpath : "1/3rd G, 4(+1)/1st B, 1/NN",
+            m_image : "'welcometobarrierbay_mbass.png'",
+            mscore : "38025",
             } 
         },
 { value : "Welcome to Paradise by Green Day", 
