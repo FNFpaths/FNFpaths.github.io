@@ -10787,6 +10787,35 @@ const songs = [
             mscore : "66186",
             } 
         },
+{ value : "KONKON Beats (白上フブキ) by Shirakami Fubuki", 
+            data : {
+            shortname : "konkonbeats",
+
+            dpath : "1(+1)/1st GB, 1/4th GO, 1/24th R, 1/NN, 1/2nd RY, 1/3rd GO, 1/1st GO, 1/19th O",
+            d_image : "'konkonbeats_drums.png'",
+            dscore : "188784",
+
+            vpath : "1/4th O, 1/NN, 1/6th O, 1/2nd O, 1/1st Y, 1/6th O, 1/5th O",
+            v_image : "'konkonbeats_vocals.png'",
+            vscore : "116265",
+
+            gpath : "1/NN, 1/1st YB, 1/4th G, 1/15th Y, 1/1st RYB, 1/2nd RB, 1/4th G, 1/4th G, 1/15th Y",
+            g_image : "'konkonbeats_guitar.png'",
+            gscore : "204225",
+
+            bpath : "1/4th B, 1/3rd B, 1/13th B, 1/5th B, 1/NN, 1/1st B, 1/NN, 1/3rd R",
+            b_image : "'konkonbeats_bass.png'",
+            bscore : "151668",
+
+            lpath : "1/NN, 1/1st RO, 1/NN, 1/9th G, 1/1st GO, 1/3rd GB, 1/21st R, 1/18th R, 1/9th G",
+            l_image : "'konkonbeats_lead.png'",
+            lscore : "185994",
+
+            mpath : "1/5th R, 1/2nd B, 1/11th B, 1/7th R, 1/NN, 1/NN, 1/NN, 1/3rd R",
+            m_image : "'konkonbeats_mbass.png'",
+            mscore : "149346",
+            } 
+        },
 { value : "Kryptonite by 3 Doors Down", 
             data : {
             shortname : "kryptonite",
@@ -14905,6 +14934,35 @@ const songs = [
             mscore : "145455",
             } 
         },
+{ value : "PEKORANDOMBRAIN! (ぺこらんだむぶれいん！[ホロライブ/兎田ぺこら]) by Usada Pekora", 
+            data : {
+            shortname : "pekorandombrain",
+
+            dpath : "1/1st O, 2/1st RB, 1/4th O, 1/1st GO, 1/5th RB, 1/9th G, 1/NN, 1/1st RY, 1/1st RY, 1/1st O, 1/6th RO, 1/6th O, 1/NN, 1/3rd RO, 1/1st GO, 1/1st RY, 1/3rd RY, 1/23rd Y",
+            d_image : "'pekorandombrain_drums.png'",
+            dscore : "267000",
+
+            vpath : "2/7th B, 1/NN, 1/NN, 1/2nd B, 1/3rd G, 1/7th B, 1/4th B, 1/6th R, 2/NN, 1/4th Y, 1/3rd G, 1/11th B, 1/NN, 1/5th Y, 1/11th B",
+            v_image : "'pekorandombrain_vocals.png'",
+            vscore : "208158",
+
+            gpath : "1/2nd R, 2/6th R, 1/1st BO, 3/1st R, 1/NN, 1/5th Y, 1/7th R, 1/4th R, 1(+1)/1st RBO, 1/NN, 1/1st R, 3(+1)/12th B",
+            g_image : "'pekorandombrain_guitar.png'",
+            gscore : "280920",
+
+            bpath : "1/5th Y, 1/3rd G, 1/5th R, 1/1st G, 2/2nd O, 1/NN, 1/NN, 1/NN, 1/1st G, 1/7th G, 1/NN, 1/NN, 1/NN, 1/NN, 2(+1)/5th Y",
+            b_image : "'pekorandombrain_bass.png'",
+            bscore : "309564",
+
+            lpath : "1/2nd G, 2/9th Y, 1/1st O, 3/1st G, 1/NN, 1/3rd Y, 1/10th R, 1/6th R, 1(+1)/2nd RB, 1/NN, 1/1st G, 1/5th O, 1/7th B, 1/NN, 1/1st G",
+            l_image : "'pekorandombrain_lead.png'",
+            lscore : "265896",
+
+            mpath : "1/5th G, 1/3rd G, 1/5th R, 1/1st G, 2/2nd O, 1/NN, 1/NN, 1/NN, 1/1st G, 1/6th B, 1/NN, 1/NN, 1/NN, 1/NN, 2(+1)/6th R",
+            m_image : "'pekorandombrain_mbass.png'",
+            mscore : "309564",
+            } 
+        },
 { value : "Perfect Night by LE SSERAFIM", 
             data : {
             shortname : "perfectnight",
@@ -16384,6 +16442,35 @@ const songs = [
             mscore : "246579",
             } 
         },
+{ value : "Saikyo Megami (最強女神†ウーサペコラ) by Usada Pekora", 
+            data : {
+            shortname : "saikyomegami",
+
+            dpath : "1/NN, 1/NN, 1/NN, 1/1st B, 1/8th R, 1/1st RB, 1/28th R, 1/NN, 1/NN, 1/8th GO, 1/3rd Y, 1/1st RO, 1/8th R, 1/2nd RY, 1/NN, 1/16th Y, 1/20th Y",
+            d_image : "'saikyomegami_drums.png'",
+            dscore : "246216",
+
+            vpath : "1/3rd GO, 1/NN, 1/8th Y, 1/5th R, 1/8th R, 1/NN, 1/1st B, 1/1st B, 1/3rd GO, 1/4th GO, 2(+1)/4th Y, 1/5th R, 1/8th R, 1/NN, 1/3rd B, 1/3rd Y, 1/NN",
+            v_image : "'saikyomegami_vocals.png'",
+            vscore : "255042",
+
+            gpath : "1/8th Y, 1/NN, 3/1st G, 1/2nd G, 1/2nd B, 1/1.5 beats after 1st RY, 1/8th Y, 2/13th Y, 1/NN, 1/3rd R, 1/1st O, 1/10th B, 1/2nd G, 2(+1)/7th Y, 1/15th B",
+            g_image : "'saikyomegami_guitar.png'",
+            gscore : "246528",
+
+            bpath : "1(+1)/14th Y, 1/3rd G, 1/4th R, 1/1st B, 1/2nd G, 1/2nd G, 1/1st Y, 1/5th Y, 1/NN, 1(+1)/14th Y, 1/NN, 2/1st B, 1/2nd G, 1/NN, 1/NN",
+            b_image : "'saikyomegami_bass.png'",
+            bscore : "167040",
+
+            lpath : "1/8th Y, 1/NN, 3/1st Y, 1/2nd G, 1/2nd B, 1/1.5 beats after 1st RY, 1/8th Y, 2/12th Y, 1/NN, 1/3rd R, 1/1st O, 1/10th B, 1/2nd G, 2(+1)/7th Y, 1/11th B",
+            l_image : "'saikyomegami_lead.png'",
+            lscore : "243290",
+
+            mpath : "1(+1)/14th Y, 1/3rd G, 1/4th R, 1/1st B, 1/2nd G, 1/2nd G, 1/1st Y, 1/5th Y, 1/NN, 1(+1)/14th Y, 1/1st G, 2/1st B, 1/2nd G, 1/NN, 1/NN",
+            m_image : "'saikyomegami_mbass.png'",
+            mscore : "166392",
+            } 
+        },
 { value : "Sandstorm by Darude", 
             data : {
             shortname : "sandstorm",
@@ -16527,6 +16614,35 @@ const songs = [
             mpath : "1/NN, 1/NN, 1/NN, 1/1st Y, 1/1st B, 1/NN, 1/1st B, 1/NN, 1/4th B, 1/NN",
             m_image : "'saveyourtears_mbass.png'",
             mscore : "187488",
+            } 
+        },
+{ value : "Say! Fanfare! (ファンファーレ!/白上フブキ [オリジナル曲]) by Shirakami Fubuki", 
+            data : {
+            shortname : "sayfanfare",
+
+            dpath : "1/10th G, 1/1st GY, 1/1st GO, 1/13th Y, 1/2nd GY, 1/2nd R, 1/2nd G, 1/NN, 1/2nd GY, 1/1st GY, 1/1st GY, 1/NN, 1/1st GY, 1/1st GY, 1/13th Y, 1/NN, 1/2nd R, 1/2nd RB",
+            d_image : "'sayfanfare_drums.png'",
+            dscore : "281952",
+
+            vpath : "1(+1)/8th Y, 1/NN, 1/NN, 1/3rd Y, 1/NN, 1/12th R, 1/1st Y, 1/NN, 1/2nd G, 1/4th O, 2/1st O, 1/4th G, 1/2nd O, 1/2nd G, 1/3rd O, 1/1st B",
+            v_image : "'sayfanfare_vocals.png'",
+            vscore : "205554",
+
+            gpath : "2/2nd Y, 1/1st BO, 1/NN, 1/NN, 1/5th G, 1/18th R, 1/1st BO, 1/6th G, 1/1st G, 1/2nd GB, 1/8th R, 3(+1)/3rd O, 1/NN, 1/8th G",
+            g_image : "'sayfanfare_guitar.png'",
+            gscore : "194405",
+
+            bpath : "1/9th R, 2/3rd Y, 1/NN, 1/NN, 1/2nd R, 1/NN, 1/3rd Y, 1/2nd G, 1/NN, 1/NN, 1/2nd R, 1/NN, 1/NN, 1/2nd G, 1/3rd G, 1/2nd R, 1/NN",
+            b_image : "'sayfanfare_bass.png'",
+            bscore : "313398",
+
+            lpath : "2/2nd B, 1/1st RO, 1/NN, 1/NN, 1(+1)/1st RO, 1/3rd R, 1/5th G, 1/2nd G, 1/2nd GB, 1/4th O, 3(+1)/3rd O, 1/NN, 1/8th G",
+            l_image : "'sayfanfare_lead.png'",
+            lscore : "188534",
+
+            mpath : "1/9th G, 2/3rd R, 1/NN, 1/NN, 1/2nd R, 1/NN, 1/3rd R, 1/4th G, 1/NN, 1/NN, 1/2nd R, 1/NN, 1/NN, 1/2nd G, 1/3rd G, 1/4th R, 1/NN",
+            m_image : "'sayfanfare_mbass.png'",
+            mscore : "313398",
             } 
         },
 { value : "Say It Ain't So by Weezer", 
