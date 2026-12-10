@@ -2580,6 +2580,35 @@ const songs = [
             mscore : "64572",
             } 
         },
+{ value : "Wow. by Post Malone", 
+            data : {
+            shortname : "boldlynx",
+
+            dpath : "1/1st GY, 1/NN, 1/5th GY, 1/2nd RY, 1/7th GY, 1/6th GY",
+            d_image : "'boldlynx_drums.png'",
+            dscore : "112176",
+
+            vpath : "1/7th Y, 1/8th R, 1/NN, 1/NN, 1/4th R, 1/2nd B",
+            v_image : "'boldlynx_vocals.png'",
+            vscore : "143850",
+
+            gpath : "1/5th R, 1(+1)/3rd G, 1/NN, 1/1st B",
+            g_image : "'boldlynx_guitar.png'",
+            gscore : "28458",
+
+            bpath : "1/8th B, 1/NN, 1/NN, 1/NN",
+            b_image : "'boldlynx_bass.png'",
+            bscore : "42422",
+
+            lpath : "1/5th R, 1/2nd B, 1/NN, 1/NN, 1/1st B",
+            l_image : "'boldlynx_lead.png'",
+            lscore : "28182",
+
+            mpath : "2/7th Y, 1/NN, 1/NN",
+            m_image : "'boldlynx_mbass.png'",
+            mscore : "39240",
+            } 
+        },
 { value : "Bonde Do Brunão by Bruno Mars", 
             data : {
             shortname : "bondedobrunao",
@@ -8262,6 +8291,35 @@ const songs = [
             mpath : "2/NN, 2/2nd R, 1/4th B, 1/2nd B, 1/4th B, 1/2nd B, 1/NN",
             m_image : "'grim_mbass.png'",
             mscore : "55635",
+            } 
+        },
+{ value : "rockstar by Post Malone ft. 21 Savage", 
+            data : {
+            shortname : "grimotter",
+
+            dpath : "1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/2nd GB, 1/2nd G, 1/2nd R, 1/NN, 1/1st R, 1/2nd GB, 1/3rd GB",
+            d_image : "'grimotter_drums.png'",
+            dscore : "154944",
+
+            vpath : "1/11th B, 1/NN, 1/1st B, 1/1st B, 1/1st R, 1/3rd Y, 1/NN, 1/NN, 1/1st O, 1/NN, 1/2nd O, 1/5th O, 1/NN, 1/NN",
+            v_image : "'grimotter_vocals.png'",
+            vscore : "175107",
+
+            gpath : "4(+1)/2 beats after 2nd G, 1/NN, 3(+1)/4th R, 1/3rd R, 1/3rd R, 1/NN, 1/NN",
+            g_image : "'grimotter_guitar.png'",
+            gscore : "62161",
+
+            bpath : "3/NN, 1/NN, 1/NN, 1/NN, 1/1st Y, 1/3rd B, 1/NN, 1/NN, 2/1st B, 1/1st Y, 1/NN",
+            b_image : "'grimotter_bass.png'",
+            bscore : "96408",
+
+            lpath : "4(+1)/2 beats after 2nd G, 1/NN, 3(+1)/4th R, 1/3rd R, 1/3rd R, 1/NN, 1/NN",
+            l_image : "'grimotter_lead.png'",
+            lscore : "62161",
+
+            mpath : "3/NN, 1/NN, 1/NN, 1/NN, 1/1st Y, 1/3rd B, 1/NN, 1/NN, 2/1st B, 1/1st Y, 1/NN",
+            m_image : "'grimotter_mbass.png'",
+            mscore : "96408",
             } 
         },
 { value : "Gwenpool's Multiverse by Epic Games", 
@@ -17513,6 +17571,35 @@ const songs = [
             mpath : "1/5th R, 1/NN, 1/NN, 1/2nd Y, 1/NN",
             m_image : "'slay_mbass.png'",
             mscore : "76890",
+            } 
+        },
+{ value : "Congratulations by Post Malone ft. Quavo", 
+            data : {
+            shortname : "slyheron",
+
+            dpath : "1/4th GY, 1/1st GY, 1/3rd GY, 1/3rd GY, 1/1st GY, 1/8th GY",
+            d_image : "'slyheron_drums.png'",
+            dscore : "112320",
+
+            vpath : "3/1st B, 1/22nd Y, 1/11th Y, 1/5th G, 2/3rd B, 1/2nd Y, 1/NN, 1/6th Y",
+            v_image : "'slyheron_vocals.png'",
+            vscore : "168777",
+
+            gpath : "1/1st G, 3(+1)/2nd G, 1/NN, 3/NN, 1/NN, 1/NN, 1/1st B",
+            g_image : "'slyheron_guitar.png'",
+            gscore : "58821",
+
+            bpath : "2(+1)/14th B, 3(+1)/2nd R, 3/1st B",
+            b_image : "'slyheron_bass.png'",
+            bscore : "106218",
+
+            lpath : "1/1st G, 3(+1)/2nd G, 1/NN, 3(+1)/NN, 1/NN, 1/1st B",
+            l_image : "'slyheron_lead.png'",
+            lscore : "57291",
+
+            mpath : "2(+1)/14th B, 3(+1)/2nd R, 3/1st B",
+            m_image : "'slyheron_mbass.png'",
+            mscore : "106218",
             } 
         },
 { value : "Smells Like Teen Spirit by Nirvana", 
