@@ -4146,6 +4146,35 @@ const songs = [
             mscore : "160488",
             } 
         },
+{ value : "Cliffs of Dover by Eric Johnson", 
+            data : {
+            shortname : "cliffsofdover",
+
+            dpath : "1/6th R, 1/1st GO, 1/1st GO, 1/17th O, 1/1st R, 1/1st GO, 1/NN, 1/13th O, 1/NN, 1/1st B, 1/10th O, 1/1st B, 1/29th O, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
+            d_image : "'cliffsofdover_drums.png'",
+            dscore : "182271",
+
+            vpath : "",
+            v_image : "'cliffsofdover_vocals.png'",
+            vscore : "",
+
+            gpath : "1/7th O, 1/NN, 1/3rd Y, 1/4th R, 1/3rd O, 1/2nd Y, 1/1st G, 1/NN, 1/10th Y, 1/NN, 1/2nd B, 2/2nd GY, 1/3rd B, 2/1st Y, 1/2nd B, 1/NN, 1/6th O, 1/4th Y",
+            g_image : "'cliffsofdover_guitar.png'",
+            gscore : "252395",
+
+            bpath : "1/11th B, 1/7th R, 1/3rd O, 1/2nd O, 1/2nd Y, 1/4th O, 1/1st O, 1/NN, 1/5.7 beats after 1st R, 1/6.7 beats after NN, 2/1st O, 1/6th G, 1/1st O, 1/8th Y, 1/6th G, 1/NN",
+            b_image : "'cliffsofdover_bass.png'",
+            bscore : "216522",
+
+            lpath : "1/11th G, 1/NN, 1/2nd G, 1/5th R, 1/3rd O, 1/2nd Y, 1/1st G, 1/NN, 1/9th Y, 1/NN, 1/3rd G, 2/2nd GY, 1/4th R, 2/1st Y, 1/2nd B, 1/NN, 1/6th O, 1/4th Y",
+            l_image : "'cliffsofdover_lead.png'",
+            lscore : "248712",
+
+            mpath : "1/11th B, 1/2nd O, 1/3rd O, 1/NN, 1/2nd Y, 1/4th O, 1/1st O, 1/NN, 1/5.7 beats after 1st R, 1/6.7 beats after NN, 2/1st O, 1/6th G, 1/1st O, 1/1st O, 1/6th G, 1/NN",
+            m_image : "'cliffsofdover_mbass.png'",
+            mscore : "213912",
+            } 
+        },
 { value : "Clint Eastwood by Gorillaz", 
             data : {
             shortname : "clinteastwood",
@@ -4407,6 +4436,35 @@ const songs = [
             mscore : "115983",
             } 
         },
+{ value : "Cowboys from Hell by Pantera", 
+            data : {
+            shortname : "cowboysfromhell",
+
+            dpath : "1/5th Y, 1/12th GY, 1/3rd RY, 1/5th Y, 1/8th GY, 3(+1)/3rd RB, 2/3rd RB",
+            d_image : "'cowboysfromhell_drums.png'",
+            dscore : "252864",
+
+            vpath : "1/5th R, 1/24th Y, 1/11th O, 1/4th Y, 1/4th Y",
+            v_image : "'cowboysfromhell_vocals.png'",
+            vscore : "97041",
+
+            gpath : "1/1st RY, 1/13th G, 1/37th G, 1/1st RY, 1/17th G, 1/32nd G, 2/1st G, 1/2nd O, 1/2nd O, 1/1st RY, 1/11th G",
+            g_image : "'cowboysfromhell_guitar.png'",
+            gscore : "299088",
+
+            bpath : "3/NN, 2(+1)/51st G, 2/11th Y, 1/NN, 1/NN, 1/NN",
+            b_image : "'cowboysfromhell_bass.png'",
+            bscore : "329022",
+
+            lpath : "1/1st RY, 1/13th G, 1/37th G, 1/1st RY, 1/6th G, 1/32nd G, 2/2nd G, 1/1st G, 1/2nd O, 1/1st RY, 1/11th G",
+            l_image : "'cowboysfromhell_lead.png'",
+            lscore : "294936",
+
+            mpath : "3/NN, 2(+1)/50th G, 2/8th Y, 1/NN, 1/NN, 1/NN",
+            m_image : "'cowboysfromhell_mbass.png'",
+            mscore : "328590",
+            } 
+        },
 { value : "Cradles by Sub Urban", 
             data : {
             shortname : "cradles",
@@ -4463,6 +4521,35 @@ const songs = [
             mpath : "3/1st G, 2/NN, 2/NN, 2/NN, 2/NN",
             m_image : "'crankthat_mbass.png'",
             mscore : "46845",
+            } 
+        },
+{ value : "Crazy Train by Ozzy Osbourne", 
+            data : {
+            shortname : "crazytrain",
+
+            dpath : "2(+1)/6th GB, 1/NN, 2/1st GB, 1/NN, 1/1st GB, 1/22nd G, 4(+1)/1st RY, 1/NN, 1/23rd O",
+            d_image : "'crazytrain_drums.png'",
+            dscore : "320688",
+
+            vpath : "1/4th O, 1/4th O, 1/1st O, 1/1st O, 1/4th O, 1/1st O, 1/3rd O, 1/5th O, 1/4th O",
+            v_image : "'crazytrain_vocals.png'",
+            vscore : "87259",
+
+            gpath : "1/3rd RB, 1/1st RB, 1/NN, 2/3rd RB, 1/8th RB, 1(+1)/2nd GR, 1/1.5 beats after 2nd YO, 1/11th Y, 1/5th B, 1/3rd RB, 1/2nd RB, 1/1st RB, 1/1st R, 1/1st RB",
+            g_image : "'crazytrain_guitar.png'",
+            gscore : "322145",
+
+            bpath : "4(+1)/2nd Y, 1/NN, 4(+1)/3rd Y, 1/NN, 1/3rd G, 3/2nd B, 1/NN",
+            b_image : "'crazytrain_bass.png'",
+            bscore : "303210",
+
+            lpath : "1/3rd RY, 1/1st RY, 1/NN, 2/3rd RY, 1/8th RY, 1(+1)/2nd GY, 1/1.5 beats after 2nd RO, 1/9th Y, 1/2nd R, 1/3rd RY, 1/2nd RY, 1/1st RY, 1/2nd R, 1/1st RY",
+            l_image : "'crazytrain_lead.png'",
+            lscore : "319669",
+
+            mpath : "4(+1)/2nd Y, 1/NN, 4(+1)/3rd Y, 1/NN, 1/3rd G, 3/2nd B, 1/NN",
+            m_image : "'crazytrain_mbass.png'",
+            mscore : "303210",
             } 
         },
 { value : "C.R.E.A.M. (Cash Rules Everything Around Me) by Wu-Tang Clan", 
@@ -8409,6 +8496,35 @@ const songs = [
             mscore : "30627",
             } 
         },
+{ value : "Hangar 18 by Megadeth", 
+            data : {
+            shortname : "hangareighteen",
+
+            dpath : "1/1st RY, 2/3rd RY, 1/5th RY, 1/NN, 1/2nd RB, 1/21st GB, 1/1st GO, 1/5th RY, 1/NN, 1/2nd RB, 1/8th RB, 1/NN, 1/23rd O, 1/28th O, 1/NN, 1/NN, 2/49th O",
+            d_image : "'hangareighteen_drums.png'",
+            dscore : "398880",
+
+            vpath : "2(+1)/8th O, 1/1st O",
+            v_image : "'hangareighteen_vocals.png'",
+            vscore : "33903",
+
+            gpath : "1/1st YO, 2/3rd B, 4/3rd Y, 1/NN, 4(+1)/3rd Y, 1/29th Y, 2/1st RY, 1/NN, 1/4th RY, 1/1st RY, 1/19th O",
+            g_image : "'hangareighteen_guitar.png'",
+            gscore : "400636",
+
+            bpath : "1/NN, 2/3rd B, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 4/3rd R, 1/NN, 1/13th G, 1/19th G, 1/16th G, 1/14th G, 1/14th G, 1/11th G",
+            b_image : "'hangareighteen_bass.png'",
+            bscore : "445140",
+
+            lpath : "1/NN, 2/2nd R, 4/3rd Y, 1/NN, 4(+1)/3rd Y, 1/24th Y, 2/1st RB, 1/6th G, 1/2nd O, 1/7th B, 1/24th O",
+            l_image : "'hangareighteen_lead.png'",
+            lscore : "366472",
+
+            mpath : "1/NN, 2/4th B, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 4/3rd R, 1/NN, 1/14th G, 1/22nd G, 1/18th G, 1/15th G, 1/15th G, 1/12th G",
+            m_image : "'hangareighteen_mbass.png'",
+            mscore : "443250",
+            } 
+        },
 { value : "Happier Than Ever - Edit by Billie Eilish", 
             data : {
             shortname : "happierthanever",
@@ -10988,6 +11104,35 @@ const songs = [
             mpath : "1/5th GB, 1/6th G, 1/12th G, 1/NN, 1/2nd Y, 1/10th G, 1/5th G, 1/7th Y, 1/5th R, 1/9th Y, 1/2nd Y, 1/7th Y, 1/11th R",
             m_image : "'lachryma_mbass.png'",
             mscore : "219564",
+            } 
+        },
+{ value : "Laid to Rest by Lamb of God", 
+            data : {
+            shortname : "laidtorest",
+
+            dpath : "1/15th O, 1/5th G, 1/25th O, 1/22nd O, 1/NN, 1/NN, 1/22nd O, 1/6th O, 3/1st R, 1/1st Y, 1/14th O, 1/1st B, 1/53rd O",
+            d_image : "'laidtorest_drums.png'",
+            dscore : "270000",
+
+            vpath : "1/1st O, 1/4th R, 1/3rd R, 1/3rd B, 1/NN, 1/NN, 1/NN, 1/7th O",
+            v_image : "'laidtorest_vocals.png'",
+            vscore : "71616",
+
+            gpath : "1/NN, 1/1st RY, 1/2nd G, 2/7th R, 1/8th G, 2/9th G, 2/35th G, 1/13th G, 1/NN, 3/5th B",
+            g_image : "'laidtorest_guitar.png'",
+            gscore : "260185",
+
+            bpath : "2(+1)/24th R, 1/NN, 1/6th G, 1/11th R, 1/NN, 1/9th G, 3/5th G, 1/7th G, 1/NN, 1/NN, 1/3rd R",
+            b_image : "'laidtorest_bass.png'",
+            bscore : "351622",
+
+            lpath : "1/NN, 1/1st RY, 1/2nd G, 2/16th R, 1/8th G, 2/9th G, 2/35th G, 1/13th G, 1/NN, 3/5th B",
+            l_image : "'laidtorest_lead.png'",
+            lscore : "260185",
+
+            mpath : "2(+1)/24th R, 1/NN, 1/6th G, 1/11th R, 1/NN, 1/9th G, 3/5th G, 1/7th G, 1/NN, 1/NN, 1/6th G",
+            m_image : "'laidtorest_mbass.png'",
+            mscore : "351270",
             } 
         },
 { value : "L'amour Caché by Gijs Knol", 
@@ -14816,6 +14961,35 @@ const songs = [
             mpath : "1/2nd R, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/1st O, 1/NN, 1/NN, 1/NN, 1/NN",
             m_image : "'paradisepulse_mbass.png'",
             mscore : "113760",
+            } 
+        },
+{ value : "Paranoid by Black Sabbath", 
+            data : {
+            shortname : "paranoid",
+
+            dpath : "1/31st O, 1/NN, 1/5th GO, 1/NN, 1/2nd O, 1/8th O, 1/14th O, 1/8th O, 1/13th O, 1/NN, 1/2nd O",
+            d_image : "'paranoid_drums.png'",
+            dscore : "159840",
+
+            vpath : "1/8th B, 1/1st O, 1/NN, 1/1st R, 1/5th B",
+            v_image : "'paranoid_vocals.png'",
+            vscore : "44172",
+
+            gpath : "1/NN, 1/1st R, 1/31st Y, 2/1st YBO, 1/7th Y, 1(+1)/4th G, 1/31st Y, 1/1st R, 1/31st Y, 1/23rd Y",
+            g_image : "'paranoid_guitar.png'",
+            gscore : "162700",
+
+            bpath : "1/NN, 1/NN, 1/2nd R, 1/NN, 1/NN, 1/NN, 1/10th R, 1/10th R, 1/NN, 1/NN, 1/NN",
+            b_image : "'paranoid_bass.png'",
+            bscore : "206901",
+
+            lpath : "1/19th Y, 1/1st R, 1/31st Y, 2/1st GB, 1/7th Y, 1(+1)/7th O, 1/31st Y, 1/1st R, 1/31st Y, 1/23rd Y",
+            l_image : "'paranoid_lead.png'",
+            lscore : "151897",
+
+            mpath : "1/NN, 1/NN, 1/2nd G, 1/NN, 1/NN, 1/NN, 1/10th R, 1/10th R, 1/NN, 1/NN, 1/NN",
+            m_image : "'paranoid_mbass.png'",
+            mscore : "206679",
             } 
         },
 { value : "parents by YUNGBLUD", 
@@ -19253,6 +19427,35 @@ const songs = [
             mpath : "1/NN, 4(+1)/7th O, 1/1st G, 1/6th G",
             m_image : "'taxes_mbass.png'",
             mscore : "120096",
+            } 
+        },
+{ value : "Texas Flood by Stevie Ray Vaughan", 
+            data : {
+            shortname : "texasflood",
+
+            dpath : "1/1st RB, 1/1st RB, 1/1st RB, 1/NN, 1/4th RB, 1/4th RB, 1/3rd RB, 1/NN, 1/3rd RB, 1/7th GB, 1/10th GB, 1/NN, 1/8th GB, 1/13th GB, 1/9th GB, 1/NN",
+            d_image : "'texasflood_drums.png'",
+            dscore : "308860",
+
+            vpath : "1/2nd O, 1/3rd O, 1/2nd O, 1/0.92 beats after 2nd O, 1/2nd R",
+            v_image : "'texasflood_vocals.png'",
+            vscore : "57660",
+
+            gpath : "1/NN, 1/12th Y, 1/1st Y, 1/After 0.082 beats, 1/2nd G, 1/NN, 1/2nd G, 1/1st R, 1/8th R, 1/After 0.5 beats, 1(+1)/13th R, 1/1st G, 1/3rd G, 1/11th Y",
+            g_image : "'texasflood_guitar.png'",
+            gscore : "249936",
+
+            bpath : "1/0.75 beats after 6th G, 1/4th O, 1/2nd Y, 1/2nd R, 1/NN, 1/2nd G, 1/NN, 1(+1)/14th Y, 1/NN, 1/4th G, 1/NN, 1/NN, 1/2nd G, 1/7th Y, 1/NN",
+            b_image : "'texasflood_bass.png'",
+            bscore : "248445",
+
+            lpath : "1/3rd B, 1/1.3 beats after 6th B, 1/1st Y, 1/After 0.082 beats, 1/2nd G, 1/NN, 1/2nd G, 1/1st Y, 1(+1)/4th B, 2(+1)/3rd O, 1/3rd G, 1/2nd RY",
+            l_image : "'texasflood_lead.png'",
+            lscore : "216936",
+
+            mpath : "1/0.75 beats after 7th G, 1/4th O, 1/2nd Y, 1/2nd R, 1/NN, 1/2nd G, 1/NN, 1(+1)/13th Y, 1/NN, 1/4th G, 1/NN, 1/NN, 1/2nd G, 1/7th Y, 1/NN",
+            m_image : "'texasflood_mbass.png'",
+            mscore : "248445",
             } 
         },
 { value : "That's What I Like by Bruno Mars", 
