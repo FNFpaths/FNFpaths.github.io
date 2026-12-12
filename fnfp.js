@@ -4168,7 +4168,7 @@ const songs = [
 
             lpath : "1/11th G, 1/NN, 1/2nd G, 1/5th R, 1/3rd O, 1/2nd Y, 1/1st G, 1/NN, 1/9th Y, 1/NN, 1/3rd G, 2/2nd GY, 1/4th R, 2/1st Y, 1/2nd B, 1/NN, 1/6th O, 1/4th Y",
             l_image : "'cliffsofdover_lead.png'",
-            lscore : "248712",
+            lscore : "249480",
 
             mpath : "1/11th B, 1/2nd O, 1/3rd O, 1/NN, 1/2nd Y, 1/4th O, 1/1st O, 1/NN, 1/5.7 beats after 1st R, 1/6.7 beats after NN, 2/1st O, 1/6th G, 1/1st O, 1/1st O, 1/6th G, 1/NN",
             m_image : "'cliffsofdover_mbass.png'",
