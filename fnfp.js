@@ -12991,6 +12991,35 @@ const songs = [
             mscore : "117675",
             } 
         },
+{ value : "Milk N Cookies by Coi Leray ft. Lucky Daye", 
+            data : {
+            shortname : "milkncookies",
+
+            dpath : "1/5th GY, 1/5th GY, 1/1st GY, 1/5th GY, 1/1st GY, 1/1st GY, 1/NN, 2/1st GY, 1/5th GY",
+            d_image : "'milkncookies_drums.png'",
+            dscore : "149184",
+
+            vpath : "1/3rd B, 1/NN, 1/15th R, 1/4th B, 1/NN, 2/2nd G, 1/15th R",
+            v_image : "'milkncookies_vocals.png'",
+            vscore : "121689",
+
+            gpath : "3/1st GYB, 1/4th B, 1/NN, 1/1st GYB, 1(+1)/1st RYB, 1/NN, 1/2nd B",
+            g_image : "'milkncookies_guitar.png'",
+            gscore : "87876",
+
+            bpath : "1/3rd R, 1/3rd B, 1/3rd R, 1/1st G, 1/3rd R, 1/3rd R, 1/1st G, 1/NN, 1/1st G",
+            b_image : "'milkncookies_bass.png'",
+            bscore : "63555",
+
+            lpath : "3/1st GB, 1/4th R, 1/NN, 1/1st GB, 3/NN, 1/2nd B",
+            l_image : "'milkncookies_lead.png'",
+            lscore : "75888",
+
+            mpath : "1/3rd R, 1/3rd B, 1/3rd R, 1/1st G, 1/3rd R, 1/3rd R, 1/1st G, 1/NN, 1/1st G",
+            m_image : "'milkncookies_mbass.png'",
+            mscore : "63555",
+            } 
+        },
 { value : "MILLION DOLLAR BABY by Tommy Richman", 
             data : {
             shortname : "milliondollarbaby",
@@ -13656,6 +13685,35 @@ const songs = [
             mpath : "4/2nd R",
             m_image : "'mysound_mbass.png'",
             mscore : "15933",
+            } 
+        },
+{ value : "Naughty List by Bigger Story Music", 
+            data : {
+            shortname : "naughtylist",
+
+            dpath : "1/NN, 1/16th RY, 1/1st Y, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/13th GY",
+            d_image : "'naughtylist_drums.png'",
+            dscore : "115632",
+
+            vpath : "2/4th Y, 1/5th R, 1/5th R, 1/4th Y, 1/1st B, 1/6th B, 1/3rd G",
+            v_image : "'naughtylist_vocals.png'",
+            vscore : "75254",
+
+            gpath : "2/1st RB, 3/3rd RB, 1(+1)/5th YB, 1/NN, 1/1st GY",
+            g_image : "'naughtylist_guitar.png'",
+            gscore : "171531",
+
+            bpath : "1/3rd B, 1/NN, 1/5th R, 1/NN, 1/NN, 1/1st Y, 1/NN, 1/5th B, 1/8th R",
+            b_image : "'naughtylist_bass.png'",
+            bscore : "122972",
+
+            lpath : "2/1st RB, 3/3rd RB, 1(+1)/5th GO, 1/NN, 1/8th GB",
+            l_image : "'naughtylist_lead.png'",
+            lscore : "170239",
+
+            mpath : "1/3rd B, 1/NN, 1/5th R, 1/NN, 1/NN, 1/1st Y, 1/NN, 1/5th B, 1/8th R",
+            m_image : "'naughtylist_mbass.png'",
+            mscore : "122774",
             } 
         },
 { value : "NEVER ENOUGH by Turnstile", 
