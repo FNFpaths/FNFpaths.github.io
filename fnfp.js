@@ -3624,6 +3624,35 @@ const songs = [
             mscore : "122256",
             } 
         },
+{ value : "Carol of the Bells by Scott Silbert", 
+            data : {
+            shortname : "carolofthebells",
+
+            dpath : "1/1st RY, 1/3rd GB, 1/19th GB, 1/NN, 1/3rd GB, 1/1st GB, 1/9th RB, 1/12th GB, 1/NN, 1/9th G, 3/1st GO",
+            d_image : "'carolofthebells_drums.png'",
+            dscore : "190080",
+
+            vpath : "1/4th G, 1/3.8 beats after 2nd R, 1(+1)/3rd G, 1/5th G, 1/1st O, 1/3rd Y, 1/2nd R, 1/NN",
+            v_image : "'carolofthebells_vocals.png'",
+            vscore : "82304",
+
+            gpath : "1/4th B, 1/NN, 1/3rd B, 1/2nd B, 1/3rd B, 1/3rd G, 1/1st O, 3/4th O",
+            g_image : "'carolofthebells_guitar.png'",
+            gscore : "80296",
+
+            bpath : "1/2nd G, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/2nd R, 1/NN, 1/NN, 1/3rd R, 2/NN",
+            b_image : "'carolofthebells_bass.png'",
+            bscore : "97528",
+
+            lpath : "1/4th B, 1/NN, 1/3rd B, 1/2nd B, 1/3rd B, 1/3rd G, 1/1st O, 1/3rd B, 1/3rd B, 1/7th R",
+            l_image : "'carolofthebells_lead.png'",
+            lscore : "78472",
+
+            mpath : "1/2nd G, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/2nd R, 1/NN, 1/NN, 1/3rd R, 2/NN",
+            m_image : "'carolofthebells_mbass.png'",
+            mscore : "97528",
+            } 
+        },
 { value : "Carry on Wayward Son by Kansas", 
             data : {
             shortname : "carryonwaywardson",
@@ -5159,6 +5188,35 @@ const songs = [
             mpath : "1(+1)/12th R, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
             m_image : "'decade_mbass.png'",
             mscore : "161751",
+            } 
+        },
+{ value : "Deck The Wall by Epic Games", 
+            data : {
+            shortname : "deckthewall",
+
+            dpath : "1/NN, 1/4th GY, 1/9th GB, 1/NN, 1/4th GB, 1/4th G, 1/NN, 1/12th GB, 1/2nd GB, 1/2nd R",
+            d_image : "'deckthewall_drums.png'",
+            dscore : "134352",
+
+            vpath : "1/4th Y, 1/NN, 1/2nd B, 1/3rd R, 1/After 0.082 beats",
+            v_image : "'deckthewall_vocals.png'",
+            vscore : "53280",
+
+            gpath : "1/1st YO, 1/1st RY, 1/0.67 beats after 4th R, 1/1st GB, 1(+1)/1st GR, 1/3rd R, 1/2nd Y, 1/1st YO, 1/9th G",
+            g_image : "'deckthewall_guitar.png'",
+            gscore : "106732",
+
+            bpath : "1/4th B, 1/1st Y, 1/3rd R, 1/2nd B, 1/6th Y, 1/4th R, 1(+1)/5th G, 1/1st Y, 1/1st R",
+            b_image : "'deckthewall_bass.png'",
+            bscore : "104552",
+
+            lpath : "1/1st GY, 1/1st RY, 1/0.67 beats after 4th G, 1/1st GB, 1(+1)/1st GY, 1/3rd Y, 1/2nd Y, 1/1st GO, 1/2nd G",
+            l_image : "'deckthewall_lead.png'",
+            lscore : "104964",
+
+            mpath : "1/4th B, 1/1st Y, 1/3rd R, 1/2nd R, 1/5th Y, 1/5th G, 1(+1)/6th G, 1/1st Y, 1/1st R",
+            m_image : "'deckthewall_mbass.png'",
+            mscore : "104552",
             } 
         },
 { value : "deja vu by Olivia Rodrigo", 
