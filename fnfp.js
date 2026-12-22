@@ -6756,6 +6756,35 @@ const songs = [
             mscore : "124155",
             } 
         },
+{ value : "Feliz Navidad by José Feliciano", 
+            data : {
+            shortname : "feliznavidad",
+
+            dpath : "3/1st Y, 1/1st Y, 3/1st Y, 1/4th RO, 1/4th O, 2/3rd RO, 1/1st Y",
+            d_image : "'feliznavidad_drums.png'",
+            dscore : "132768",
+
+            vpath : "2/2nd B, 1/5th O, 1/2nd Y, 1/2nd Y, 1/5th O, 1/5th O, 1/2nd Y, 1/2nd Y, 1/5th O, 1/5th O",
+            v_image : "'feliznavidad_vocals.png'",
+            vscore : "121419",
+
+            gpath : "1/3rd O, 1/1st RYO, 1/3rd R, 1/1st RY, 1/4th Y, 1(+1)/2nd B, 1/4th Y, 1/4th Y, 2/3rd Y, 1/1st RY",
+            g_image : "'feliznavidad_guitar.png'",
+            gscore : "88036",
+
+            bpath : "1/8th O, 1/3rd Y, 1/6th Y, 1/3rd G, 1/NN, 2/4th B, 1/NN, 1/NN, 1/NN, 1/7th G, 1/18th R",
+            b_image : "'feliznavidad_bass.png'",
+            bscore : "185778",
+
+            lpath : "1/3rd O, 1/1st GY, 1/3rd R, 1/1st RY, 1/4th Y, 1(+1)/2nd B, 1/4th Y, 1/4th Y, 2/3rd Y, 1/1st RY",
+            l_image : "'feliznavidad_lead.png'",
+            lscore : "84564",
+
+            mpath : "1/8th O, 1/3rd Y, 1/5th G, 1/3rd G, 1/NN, 2/3rd B, 1/NN, 1/NN, 1/NN, 1/7th G, 1/NN",
+            m_image : "'feliznavidad_mbass.png'",
+            mscore : "182862",
+            } 
+        },
 { value : "Fell In Love With A Girl by The White Stripes", 
             data : {
             shortname : "fellinlovewithagirl",
@@ -7363,6 +7392,35 @@ const songs = [
             mpath : "2/1st Y, 1/NN, 1/NN, 1/2.7 beats after 3rd Y, 1/NN, 1/NN, 1/2nd R",
             m_image : "'fourraws_mbass.png'",
             mscore : "63576",
+            } 
+        },
+{ value : "The Four Seasons: Winter (UK Drill Remix) by John Lee", 
+            data : {
+            shortname : "fourseasonswinter",
+
+            dpath : "1/5th GY, 1/28th Y, 2/1st GY, 1/4th GY",
+            d_image : "'fourseasonswinter_drums.png'",
+            dscore : "115056",
+
+            vpath : "1/2nd RY, 1/2nd RY, 2/1st RO, 1/1st RY",
+            v_image : "'fourseasonswinter_vocals.png'",
+            vscore : "92370",
+
+            gpath : "1/7th B, 3(+1)/9th G, 1/1st B",
+            g_image : "'fourseasonswinter_guitar.png'",
+            gscore : "120528",
+
+            bpath : "3/1st G",
+            b_image : "'fourseasonswinter_bass.png'",
+            bscore : "31350",
+
+            lpath : "1/7th R, 3(+1)/24th R, 1/1st B",
+            l_image : "'fourseasonswinter_lead.png'",
+            lscore : "120528",
+
+            mpath : "3/1st G",
+            m_image : "'fourseasonswinter_mbass.png'",
+            mscore : "31350",
             } 
         },
 { value : "Freakin' Out by Dexter and the Moonrocks", 
@@ -11278,6 +11336,35 @@ const songs = [
             mpath : "1(+1)/13th R, 2/5th R, 1/1st Y",
             m_image : "'larrysplace_mbass.png'",
             mscore : "47844",
+            } 
+        },
+{ value : "Last Christmas by Wham!", 
+            data : {
+            shortname : "lastchristmas",
+
+            dpath : "1/5th GY, 1/NN, 1/5th RY, 1/NN, 1/1st GY, 1/5th RY, 1/NN, 1/5th GY, 1/NN, 1/2nd RY, 1/NN, 1/8th RY, 1/1st GY",
+            d_image : "'lastchristmas_drums.png'",
+            dscore : "285264",
+
+            vpath : "3(+1)/5th O, 1/NN, 1/0.5 beats after 3rd R, 1/7th B, 1/5th B, 1/3rd G, 1(+1)/6th R",
+            v_image : "'lastchristmas_vocals.png'",
+            vscore : "131841",
+
+            gpath : "1/7th RY, 1/NN, 1/NN, 1/6th GY, 1/3rd GB, 1/4th RY, 1/9th RY, 2/6th GY, 1/4th RY, 1/3rd RB, 1/NN, 1/5th R",
+            g_image : "'lastchristmas_guitar.png'",
+            gscore : "211872",
+
+            bpath : "1/2nd Y, 1/2nd Y, 1/NN, 1/NN, 1/2nd Y, 1/NN, 1/2nd Y, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
+            b_image : "'lastchristmas_bass.png'",
+            bscore : "229716",
+
+            lpath : "1/7th RY, 1/NN, 1/NN, 1/6th RY, 1/3rd RB, 1/4th RY, 1/9th RY, 2/6th RY, 1/4th RY, 1/3rd RB, 1/NN, 1/5th R",
+            l_image : "'lastchristmas_lead.png'",
+            lscore : "211872",
+
+            mpath : "1/2nd Y, 1/2nd Y, 1/NN, 1/NN, 1/2nd Y, 1/NN, 1/2nd Y, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
+            m_image : "'lastchristmas_mbass.png'",
+            mscore : "228636",
             } 
         },
 { value : "Last Resort (2020) by Papa Roach", 
