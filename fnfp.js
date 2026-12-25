@@ -5393,6 +5393,35 @@ const songs = [
             mscore : "180090",
             } 
         },
+{ value : "Disassembly Required by Liam Vickers", 
+            data : {
+            shortname : "disassemblyrequired",
+
+            dpath : "1/6th G, 1/6th G, 1/2nd G",
+            d_image : "'disassemblyrequired_drums.png'",
+            dscore : "46224",
+
+            vpath : "1/4th Y, 1(+1)/8th Y",
+            v_image : "'disassemblyrequired_vocals.png'",
+            vscore : "43482",
+
+            gpath : "1/NN, 2/6th B, 1/7th Y, 1/NN",
+            g_image : "'disassemblyrequired_guitar.png'",
+            gscore : "55152",
+
+            bpath : "1/22nd G, 1/NN, 1/1st G, 1/13th G",
+            b_image : "'disassemblyrequired_bass.png'",
+            bscore : "86547",
+
+            lpath : "1/NN, 1/NN, 1/8th Y, 1/7th Y, 1/NN",
+            l_image : "'disassemblyrequired_lead.png'",
+            lscore : "54864",
+
+            mpath : "1/22nd G, 1/NN, 1/1st G, 1/13th G",
+            m_image : "'disassemblyrequired_mbass.png'",
+            mscore : "86871",
+            } 
+        },
 { value : "Disease by Lady Gaga", 
             data : {
             shortname : "disease",
@@ -20123,6 +20152,35 @@ const songs = [
             mpath : "2(+1)/19th R, 1/NN, 3/5th R, 1/NN, 1/NN",
             m_image : "'thehuntingground_mbass.png'",
             mscore : "92232",
+            } 
+        },
+{ value : "The Knife Dance by AJ Dispirito", 
+            data : {
+            shortname : "theknifedance",
+
+            dpath : "1(+1)/1st RY, 1/NN",
+            d_image : "'theknifedance_drums.png'",
+            dscore : "80910",
+
+            vpath : "1/NN, 1/2 beats after 1st GY, 1/6th R",
+            v_image : "'theknifedance_vocals.png'",
+            vscore : "44775",
+
+            gpath : "2/6th B, 1/10th Y",
+            g_image : "'theknifedance_guitar.png'",
+            gscore : "49368",
+
+            bpath : "1/53rd B, 1/NN, 1/NN",
+            b_image : "'theknifedance_bass.png'",
+            bscore : "100203",
+
+            lpath : "2/6th B, 1/12th R",
+            l_image : "'theknifedance_lead.png'",
+            lscore : "49152",
+
+            mpath : "1/53rd B, 1/NN, 1/NN",
+            m_image : "'theknifedance_mbass.png'",
+            mscore : "99189",
             } 
         },
 { value : "The Last Cavallard by Epic Games", 
