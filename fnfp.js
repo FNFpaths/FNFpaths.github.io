@@ -3247,6 +3247,35 @@ const songs = [
             mscore : "96912",
             } 
         },
+{ value : "Burning Heart by DragonForce ft. Alissa White-Gluz", 
+            data : {
+            shortname : "burningheart",
+
+            dpath : "1/8th Y, 2/3rd B, 1/NN, 2/25th Y, 1/2nd B, 1/1st Y, 1/3rd B, 1/1st RB, 1/18th O, 1/2nd Y, 1/25th Y, 1/7th O, 1/4th Y, 1/NN, 1/1st RB, 3(+1)/2nd B, 2(+1)/1st RY, 1/2nd B, 1/1st Y, 1/NN, 1/4th Y, 1/5th Y, 1/NN, 1/1st Y",
+            d_image : "'burningheart_drums.png'",
+            dscore : "637920",
+
+            vpath : "2/2nd R, 1/NN, 1/1st B, 1/6th O, 1/NN, 1/4th B, 1/3rd G, 1/NN, 1/2nd O, 1/2nd O, 1/2nd Y, 1/6th O, 1/1st O, 1/2nd O",
+            v_image : "'burningheart_vocals.png'",
+            vscore : "121230",
+
+            gpath : "1/1st R, 1/14th B, 1/4th B, 1/NN, 1/NN, 4(+1)/1st BO, 1/1st RB, 1/1st G, 1/1st GRB, 1/1st RBO, 1/1st YO, 1/1st BO, 1/8th B, 1(+1)/1st GR, 2/10th B, 4(+1)/7th O, 1/21st Y, 1/12th B, 2/6th R, 1/NN, 1/1st GY, 1/1st BO, 1/1st GY",
+            g_image : "'burningheart_guitar.png'",
+            gscore : "562588",
+
+            bpath : "2(+1)/23rd Y, 1/NN, 1/NN, 1/NN, 1/1st O, 1/NN, 1/25th B, 1/NN, 1/NN, 1/NN, 1/2nd O, 1/NN, 1/1st Y, 1/NN, 1/5th Y, 1/NN, 1/3rd R, 1/NN, 1/NN, 1/NN, 1/NN, 1/1st O, 1/NN, 1/1st O, 1/NN, 1/NN, 1/NN",
+            b_image : "'burningheart_bass.png'",
+            bscore : "512112",
+
+            lpath : "1/2nd Y, 3(+1)/21st G, 4(+1)/1st RO, 1/1st RB, 1/13th Y, 4(+1)/2nd RB, 1(+1)/1st GY, 2/13th R, 4(+1)/5th O, 1/12th Y, 1/11th Y, 2/7th Y, 1/NN, 1/2nd GY, 1/1st RO, 1/2nd GY",
+            l_image : "'burningheart_lead.png'",
+            lscore : "548920",
+
+            mpath : "2(+1)/19th Y, 1/NN, 1/NN, 1/NN, 1/1st O, 1/NN, 1/25th B, 1/NN, 1/NN, 1/NN, 1/2nd O, 1/NN, 1/1st Y, 1/NN, 1/5th R, 1/NN, 1/3rd R, 1/NN, 1/NN, 1/NN, 1/NN, 1/1st O, 1/NN, 1/1st O, 1/NN, 1/NN, 1/NN",
+            m_image : "'burningheart_mbass.png'",
+            mscore : "508872",
+            } 
+        },
 { value : "bury a friend by Billie Eilish", 
             data : {
             shortname : "buryafriend",
@@ -8784,6 +8813,35 @@ const songs = [
             mpath : "1(+1)/14th R, 2/4th B, 2(+1)/4th R, 1/1st G, 1/2nd O",
             m_image : "'happydayinhell_mbass.png'",
             mscore : "86016",
+            } 
+        },
+{ value : "hate that i made you love me by Ariana Grande", 
+            data : {
+            shortname : "hatethatimade",
+
+            dpath : "1/NN, 1/NN, 1/NN, 1/5th RO, 1/NN, 1/NN, 1/11th GY",
+            d_image : "'hatethatimade_drums.png'",
+            dscore : "143136",
+
+            vpath : "1/5th B, 1/7th B, 1/NN, 1/4th B, 1/5th G, 1/1st B, 1/5th B",
+            v_image : "'hatethatimade_vocals.png'",
+            vscore : "108336",
+
+            gpath : "2(+1)/1st YBO, 2/NN, 1(+1)/1st YBO",
+            g_image : "'hatethatimade_guitar.png'",
+            gscore : "198828",
+
+            bpath : "1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
+            b_image : "'hatethatimade_bass.png'",
+            bscore : "124290",
+
+            lpath : "2(+1)/1st RO, 2/NN, 1(+1)/1st RO",
+            l_image : "'hatethatimade_lead.png'",
+            lscore : "156204",
+
+            mpath : "1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
+            m_image : "'hatethatimade_mbass.png'",
+            mscore : "123858",
             } 
         },
 { value : "Head Shot / Gas In The Truck by iShowSpeed", 
@@ -16558,6 +16616,35 @@ const songs = [
             mscore : "104619",
             } 
         },
+{ value : "Rock N Roll All Nite by KISS", 
+            data : {
+            shortname : "rocknrollallnite",
+
+            dpath : "1/11th R, 1/9th R, 1/1st GO, 1/NN, 1/NN, 1/NN, 1/NN, 1/5th O, 1/30th O, 1/4th R, 1/23rd O, 1/15th O",
+            d_image : "'rocknrollallnite_drums.png'",
+            dscore : "163584",
+
+            vpath : "1/2nd O, 1/5th Y, 1/NN, 1/After 0.58 beats, 1/2nd Y, 1/3rd Y, 1/NN, 1/4th Y, 1/NN, 1/2nd Y",
+            v_image : "'rocknrollallnite_vocals.png'",
+            vscore : "109728",
+
+            gpath : "1/4th YB, 1/2nd YO, 1/1st RY, 2(+1)/3rd RY, 1/NN, 1/1st RY, 1/4th RY, 1/5th R",
+            g_image : "'rocknrollallnite_guitar.png'",
+            gscore : "160368",
+
+            bpath : "1/NN, 1/2nd B, 1/1st O, 1(+1)/3rd O, 1/8th O, 1/NN, 1/3rd R, 1/1st O, 1/4th O",
+            b_image : "'rocknrollallnite_bass.png'",
+            bscore : "139931",
+
+            lpath : "1/1st GB, 1/2nd RO, 1/1st GB, 1/NN, 1/4th RO, 1/4th RO, 1/NN, 1/1st GB, 1/4th GB, 1/7th GB",
+            l_image : "'rocknrollallnite_lead.png'",
+            lscore : "154524",
+
+            mpath : "1/NN, 1/2nd B, 1/1st O, 1(+1)/3rd O, 1/3rd O, 1/NN, 1/3rd R, 1/1st O, 1/2nd O",
+            m_image : "'rocknrollallnite_mbass.png'",
+            mscore : "135021",
+            } 
+        },
 { value : "Rockstar by LISA", 
             data : {
             shortname : "rockstar",
@@ -22037,6 +22124,35 @@ const songs = [
             mpath : "1/8th Y, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN, 1/NN",
             m_image : "'whatislove_mbass.png'",
             mscore : "157680",
+            } 
+        },
+{ value : "What I've Done by Linkin Park", 
+            data : {
+            shortname : "whativedone",
+
+            dpath : "1/NN, 1/2nd GB, 1/NN, 1/NN, 1/NN, 1/1st RY, 2/NN, 1/3rd GB, 1/1st RB",
+            d_image : "'whativedone_drums.png'",
+            dscore : "169056",
+
+            vpath : "2/6th B, 1/2nd R, 1/NN, 1/1st R, 1/1st G, 1/1st B, 1/1st G",
+            v_image : "'whativedone_vocals.png'",
+            vscore : "60846",
+
+            gpath : "1/1st YB, 1/NN, 2/3rd Y, 1/NN, 2/3rd Y, 1/NN, 1/1st YB, 1/NN, 1/NN, 1/NN",
+            g_image : "'whativedone_guitar.png'",
+            gscore : "219570",
+
+            bpath : "2(+1)/2nd R, 2(+1)/2nd R, 1/NN, 1/2nd R, 1/NN",
+            b_image : "'whativedone_bass.png'",
+            bscore : "124560",
+
+            lpath : "1/1st RB, 1/NN, 2/3rd R, 1/NN, 2/3rd R, 1/NN, 1/1st RB, 1/NN, 1/NN, 1/NN",
+            l_image : "'whativedone_lead.png'",
+            lscore : "219570",
+
+            mpath : "2(+1)/2nd R, 2(+1)/2nd R, 1/NN, 1/2nd R, 1/NN",
+            m_image : "'whativedone_mbass.png'",
+            mscore : "124560",
             } 
         },
 { value : "What's My Age Again? by blink-182", 
